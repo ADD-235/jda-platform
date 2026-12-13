@@ -49,9 +49,9 @@ Connecter les talents • Stimuler l'innovation • Transformer l'Afrique
 ### Frontend
 - Next.js 15
 - TypeScript
-- CSS Vent arrière
+- Tailwind CSS
 - Shadcn UI
-- Mouvement Framer
+- Framer Motion
 ### Backend
 - Supabase
 - PostgreSQL
